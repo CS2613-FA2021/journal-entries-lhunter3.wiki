@@ -7,3 +7,7 @@ This journal entry is organized as seen bellow:
 * Exception handling
 * Functions
 
+
+# Data Types
+## Strings
+
