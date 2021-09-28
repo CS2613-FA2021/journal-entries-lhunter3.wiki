@@ -70,3 +70,17 @@ Assiciates values with keys. Dictionaries allow us too quickly retrieve values a
 	dictKeys = dict.keys() # list of keys
 	dictValues = dict.values() # list of values
 	dictItems = dict.items() # list of (key, value) tuples
+
+# Control Flow
+Keep in mind indentations are **very** **important** in Python. When creating while loops, for loops & if statements it is very important to have proper indentation. Like lists. It is also **necessary** to have a ***:***  after the line of your loops and if/else statements. Loops and if statements can be nested. 
+## Loops & If statements
+
+
+	while(condition):	#while loop will iterate until condition is false			
+		if (bestFruit == orange):
+			print("oranges... yummy)
+			for x in y:
+				print("this is a nested for loop")
+		elif:
+			print("You dont like oranges!?")
+		break 		#breaks from the while loop
