@@ -5,7 +5,7 @@ This journal entry is organized as seen bellow:
 * Fundamental Data Structures
 * Control flow
 * Exception handling
-* Functions
+* Usefull Functions
 
 
 
@@ -84,3 +84,23 @@ Keep in mind indentations are **very** **important** in Python. When creating wh
 		elif:
 			print("You dont like oranges!?")
 		break 		#breaks from the while loop
+#Usefull Functions
+
+## User Input
+A function that is used from grabbing input. The input function will ask a user for a string of input. The function will return the string. 
+
+	print(input("How old are you?: "))
+	How old are you?: 20
+	20
+## Opening files 
+Python has a built in file object that we can use to open files.
+
+	f = open("file.txt", 'r)
+	#do stuff
+	f.close()
+Note once we open a file we must remember to close it. If we do not close the file we will get an exception. To use this open function you must first specify the filename and then the mode. r(read),w(write),a(append),r+(read/write).
+Opening a "File" object allows us to perform multiple tasks, such as reading contents of file by line, looping over file.
+
+	for line in f:
+		print(line)
+
