@@ -79,7 +79,7 @@ Keep in mind indentations are **very** **important** in Python. When creating wh
 	while(condition):	#while loop will iterate until condition is false			
 		if (bestFruit == orange):
 			print("oranges... yummy)
-			for x in y:
+			for x in y: #will loop through y for every possible iteration
 				print("this is a nested for loop")
 		elif:
 			print("You dont like oranges!?")
