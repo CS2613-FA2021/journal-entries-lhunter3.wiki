@@ -6,7 +6,7 @@ This journal entry is organized as seen bellow:
 * Control flow
 * Exception handling
 * Usefull Functions
-
+* References
 
 
 # Data Types
@@ -128,4 +128,5 @@ Opening a "File" object allows us to perform multiple tasks, such as reading con
 
 	for line in f:
 		print(line)
-
+# References
+Think Python 2nd Edition. By Allen B. Downey
