@@ -84,8 +84,33 @@ Keep in mind indentations are **very** **important** in Python. When creating wh
 		elif:
 			print("You dont like oranges!?")
 		break 		#breaks from the while loop
-#Usefull Functions
 
+# Handling Exceptions
+To handle exceptions you must use try except statements.
+
+	try:
+		open("filename.txt",'r')
+		#dostuff
+	except:
+		print("unable to open file")
+
+# Functions
+
+## Creating a function
+
+	def sum(num1,num2):
+		print(num1+num2)
+
+## Calling a function
+When calling a function from another file you must first import it.
+
+	from file import sum
+		sum(1,2)
+
+If you do not specify the function you must call it like this:
+
+	import file
+		file.sum(1,2)
 ## User Input
 A function that is used from grabbing input. The input function will ask a user for a string of input. The function will return the string. 
 
