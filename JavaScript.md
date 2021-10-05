@@ -12,18 +12,28 @@ This journal entry is organized as seen bellow:
 
 
 ## Values, Types, and Operators
-The three ways to [declare a variable](https://www.w3schools.com/js/js_variables.asp)  in JS are: 
+Similar to Java you will need to declare a variable. However you do not need to specify its data type. The three ways to [declare a variable](https://www.w3schools.com/js/js_variables.asp)  in JS are: 
 
 | var | let | const| 
 | --- | --- | ---- |
+| Can be Redeclared ✔️| Cannot be Redeclared ❌ | Cannot be Redeclared ❌|
+| Can be Reassigned ✔️| Can be Reassigned ✔️| Cannot be Reassigned ❌|
+| Can be declared without value ✔️|Must be assigned a value when declared ✔️|Must be assigned a value when declared ✔️ |
+| Accessed outside of block ✔️ | Cant be accessed outside of block ❌ |Cant be accessed outside of block ❌|
 
-Similar to Java you will need to declare a variable. However you do not need to specify its data type. 
+Examples ⬇️ 
 
 ```JavaScript
 var name = "Lucas";
-var age = 20;
-//Note that you can declare multiple variables in one statement
-var student = True, yearOfStudy = "Third"
+var student = True, yearOfStudy = "Third" //Note that you can declare multiple variables in one statement
+let x = "banana"
+const gravity = 9.807;
+{
+let x = "orange" 
+//x = orange
+}
+//x = banana
+
 
 ```
 
