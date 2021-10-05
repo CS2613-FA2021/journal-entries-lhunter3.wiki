@@ -11,8 +11,8 @@ This journal entry is organized as seen bellow:
 * Unit Testing with Jest
 
 
-## Values, Types, and Operators
-Similar to Java you will need to declare a variable. However you do not need to specify its data type. The three ways to [declare a variable](https://www.w3schools.com/js/js_variables.asp)  in JS are: 
+## Variables, Types, and Operators
+JavaScript and Java have the same operators. Like Java, you will need to declare a variable before using it. However you do not need to specify its data type. The three ways to [declare a variable](https://www.w3schools.com/js/js_variables.asp)  in JS are: 
 
 | var | let | const| 
 | --- | --- | ---- |
@@ -37,5 +37,6 @@ let x = "orange"
 
 ```
 
+## Functions
 
 
