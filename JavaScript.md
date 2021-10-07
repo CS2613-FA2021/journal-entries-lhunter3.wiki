@@ -38,5 +38,16 @@ let x = "orange"
 ```
 
 ## Functions
+Like Java and Python functions hold an important role. To declare a function in JS you must first use the "function" keyword followed by the name of the function.
 
+```JavaScript
+function getName(name){
+return name;
+}
+```
 
+Like Python you are also able to use lambda functions!
+
+```JavaScript
+const firstName = function(name){return name}
+```
