@@ -51,3 +51,6 @@ Like Python you are also able to use lambda functions!
 ```JavaScript
 const firstName = function(name){return name}
 ```
+
+
+## Objects
