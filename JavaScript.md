@@ -77,13 +77,13 @@ const mycar = new Car("volkswagen","jetta","NaN",198000);
 class ParkingLot{
 
 constructor(name){
-this.name = name
+this.name = name;
 this.capacity = 0;
 this.parkList = [];
 }
 
 addCar(car){
-this.parkList.append(car)
+this.parkList.append(car);
 this.capacity += 1;
 }
 
