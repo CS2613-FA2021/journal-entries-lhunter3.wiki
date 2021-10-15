@@ -54,3 +54,39 @@ const firstName = function(name){return name}
 
 
 ## Objects
+<img src="https://i.pinimg.com/originals/58/d2/fa/58d2fa05030ec858fd8e30158f59fd11.gif" width="120" height="100" />
+
+
+Creating objects in JavaScript is vey similar to creating objects in Java. 
+
+```JavaScript
+function Car(manufacturer, model, price, km){
+this.manufacturer = manufacturer;
+this.model = model;
+this.price = price;
+this.km = km
+}
+//To initialize a object you use "new"
+
+const mycar = new Car("volkswagen","jetta","NaN",198000);
+```
+
+## Classes 
+
+```JavaScript
+class ParkingLot{
+
+constructor(name){
+this.name = name
+this.capacity = 0;
+this.parkList = [];
+}
+
+addCar(car){
+this.parkList.append(car)
+this.capacity += 1;
+}
+
+}
+```
+NOTE: You do not need to write "function" when creating functions within a class.
