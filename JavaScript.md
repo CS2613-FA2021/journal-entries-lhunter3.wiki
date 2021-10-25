@@ -107,13 +107,15 @@ Unlike Java, Importing modules in JavaScript can be a little tricky. We need to 
 ```JavaScript
 var import = require('module');
 ```
-** Note it is important to include "./" before the module when using the require function if you have created and exported the module yourself.
+** Note: It is important to include "./" (file location) if it is a module that has been created locally.
 
 In order to export a module you will need to add a line of code similar to this at the end of your file.
 ```JavaScript
 module.exports = name;
 
 ```
+
+## Asynchronous Programming
 
 
 
