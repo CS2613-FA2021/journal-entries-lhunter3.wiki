@@ -90,3 +90,31 @@ this.capacity += 1;
 }
 ```
 NOTE: You do not need to write "function" when creating functions within a class.
+
+## Anonymous Functions
+In JavaScript you are able to define a function using an expression. We can store the expression in a variable. This is known as a [anonymous functions](https://www.javascripttutorial.net/javascript-anonymous-functions/) (a function with no name!).
+
+```JavaScript
+
+const add = function(x,y){return x+z};
+let a = add(5,5);
+```
+
+## Modules
+
+Unlike Java, Importing modules in JavaScript can be a little tricky. We need to use the require() function.
+
+```JavaScript
+var import = require('module');
+```
+** Note it is important to include "./" before the module when using the require function if you have created and exported the module yourself.
+
+In order to export a module you will need to add a line of code similar to this at the end of your file.
+```JavaScript
+module.exports = name;
+
+```
+
+
+
+
