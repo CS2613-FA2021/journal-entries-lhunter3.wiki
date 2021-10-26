@@ -105,10 +105,46 @@ Once the file is exported we can import it using the file location as parameter.
 ## Asynchronous Programming
 
 #### What is [Asynchronous Programming](https://www.bmc.com/blogs/asynchronous-programming/#:~:text=Asynchronous%20programming%20allows%20a%20user,thus%20enhancing%20the%20user%20experience.&text=Here's%20an%20example%3A%20Data%20may,to%20submit%20to%20a%20database.&text=The%20user%20can%20continue%20in,app%20while%20the%20photo%20loads.)?
->Performing multiple tasks at once, without affecting the main program flow. ✔️ 
+Performing multiple tasks at once, without affecting the main program flow. ✔️ 
 #### Why use Asynchronous models?
-> Asynchronous models allow programs to move onto other task when others aren't completed. Asnyc models can help with user experience in a application because wait times will be cut down. Therefore a happier user.😃  
+Asynchronous models allow programs to move onto other task when others aren't completed. Asnyc models can help with user experience in a application because wait times will be cut down. Therefore a happier user.😃  
 
 #### Async in JavaScript!
+Declare an asynchronous function with `async` keyword Within this function you can use the `await` keyword. This will allow us to wait for a promise to be fulfilled.
+
+```JavaScript
+
+async function name(){
+  name = "lucas";
+  return Promise.resolve(name);
+}
+
+async function asyncExample(){
+  
+  promise = name();
+
+  await Promise.all(promise).then(            
+    responses => {
+      firstname = responses
+      }
+      console.log(firstname)
+    }
+  )
+
+}
+```
+
+## HTTP Requests
+We can use XMLHttpRequests to access information from the web! To first use this package we must install it since it is not installed automatically with Node.js
+ 
+⚠️Install XMLHttpRequests: `npm install xhr2` 
+
+
+
+Setting up XMLHttpRequests:
+- [x] Downloading Package
+- [ ] Import Package
+- [ ] Creating new Instance
+- [ ] Ready to use ✔️ 
 
 
