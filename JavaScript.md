@@ -97,8 +97,8 @@ let a = add(5,5);
 
 ## Modules
 
-Unlike Java, Importing modules in JavaScript can be a little tricky. If the file we wish to import is created locally we must first export it. `module.exports = name;`
-Once the file is exported we can import it using the file location as parameter. `var import = require('./name');` If a module is not created locally (eg. XMLHttpRequest) we can simply import it using the module name `var xml = require(XMLHttpRequest);`
+Unlike Java, Importing modules in JavaScript can be a little tricky. If the file we wish to import is created locally we must first export it. A statement like: `module.exports = name;` can be included at the end of a file to export a module.
+Once the file is exported we can import it using the file location as parameter. `var import = require('./name');` If a module is not created locally (eg. XMLHttpRequest) we can simply import it using the module name `var xml = require('XMLHttpRequest');`
 
 
 
@@ -135,16 +135,19 @@ async function asyncExample(){
 ```
 
 ## HTTP Requests
-We can use XMLHttpRequests to access information from the web! To first use this package we must install it since it is not installed automatically with Node.js
+We can use XMLHttpRequests to access information from the web! XMLHttpRequests accesses databases using APIS and EventListenners. To first use this package we must install it since it is not installed automatically with Node.js
  
 ⚠️Install XMLHttpRequests: `npm install xhr2` 
 
+🛸 Importing a XMLHttpRequests: `var XMLHttpRequest = require("xmlhttprequest").XMLHttpRequest;`
 
+🆕 Creating a new instance: `const xhr = new XMLHttpRequest();`
 
-Setting up XMLHttpRequests:
+How to Use HTTP Requests: Find a API, code snippets will be available to copy on said websites. These API's will often require an ApiKey in order to access there databases. 
+
+XMLHttpRequests CheckList:
 - [x] Downloading Package
-- [ ] Import Package
-- [ ] Creating new Instance
+- [x] Import Package
+- [x] Creating new Instance
 - [ ] Ready to use ✔️ 
-
 
