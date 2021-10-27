@@ -167,7 +167,7 @@ XMLHttpRequests CheckList:
 
 ## Unit Testing with Jest
 
-## What is Jest?
+### What is Jest?
 [Jest](https://www.valentinog.com/blog/jest/) is a JavaScript Library used for creating, running and structuring tests!.
 How to setup Jest:
 First you will need to install Jest Library. To do this you will need to use the following command: `npm i jest--save-dev` Once Jest is installed you will need to configure your package file. 
