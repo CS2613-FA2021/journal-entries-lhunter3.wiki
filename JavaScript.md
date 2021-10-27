@@ -219,5 +219,5 @@ Unlike Java. We do not need to compile the program before it is executed. That i
 
 #### Personal Opinion --- what's my favorite? 😎 
 
-After practicing with both programming languages. I would chose to program in JavaScript then Java. A large factor in this decision is my interest in web development. I found that programming in JavaScript "just made sense". It was so useful and time efficient to do be able to run code without compiling. If I had to learn a language first I would still say Java because it's familiarity to JavaScript is probably a good reason in enjoyed using it so much.
+After practicing with both programming languages. I would chose to program in JavaScript rather then Java. A large factor in this decision is my interest in web development. I found that programming in JavaScript "just made sense". It was so useful and time efficient to do be able to run code without compiling. If I had to learn a language first I would still say Java because it's familiarity to JavaScript is probably a good reason in enjoyed using it so much.
  
