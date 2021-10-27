@@ -206,7 +206,7 @@ test('7 + 3 = 10', () => {
 
 ## Under the Hood ⚙️ 
 
-Unlike Java. We do not need to compile the program before it is executed. That is because it has no compilation step! Instead, an interpreter reads over the code, interprets and runs it. This is the main difference between Java and JavaScript. Java requires compilation while JS does not. Because of this, JavaScript has become very popular because it can run in any browser "out of the box".
+Unlike Java, we do not need to compile the program before it is executed. That is because it has no compilation step! Instead, an interpreter reads over the code, interprets and runs it. This is the main difference between Java and JavaScript. Java requires compilation while JS does not. Because of this, JavaScript has become very popular because it can run in any browser "out of the box".
 
 ## Java Vs JavaScript
 
