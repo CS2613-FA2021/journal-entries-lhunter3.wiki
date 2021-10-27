@@ -10,7 +10,7 @@ This journal entry is organized as seen bellow:
 * HTTP Requests  
 * Unit Testing with Jest 
 * Under the Hood  
-
+* Java Vs JavaScript
 
 ## Variables, Types, and Operators
 JavaScript and Java have the same operators. Like Java, you will need to declare a variable before using it. However you do not need to specify its data type. The three ways to [declare a variable](https://www.w3schools.com/js/js_variables.asp)  in JS are ⬇️ 
@@ -208,7 +208,16 @@ test('7 + 3 = 10', () => {
 
 Unlike Java. We do not need to compile the program before it is executed. That is because it has no compilation step! Instead, an interpreter reads over the code, interprets and runs it. This is the main difference between Java and JavaScript. Java requires compilation while JS does not. Because of this, JavaScript has become very popular because it can run in any browser "out of the box".
 
+## Java Vs JavaScript
 
 
+| Java| JavaScript|  
+| --- | --- |
+| Compiler | Interpreted |
+| back-end development | web development |
+| Requires JDK | Requires Node.js|
 
+#### Personal Opinion --- what's my favorite? 😎 
+
+After practicing with both programming languages. I would chose to program in JavaScript then Java. A large factor in this decision is my interest in web development. I found that programming in JavaScript "just made sense". It was so useful and time efficient to do be able to run code without compiling. If I had to learn a language first I would still say Java because it's familiarity to JavaScript is probably a good reason in enjoyed using it so much.
  
