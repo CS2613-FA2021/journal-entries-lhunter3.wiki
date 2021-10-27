@@ -38,7 +38,7 @@ let x = "orange"
 ```
 
 ## Functions
-Functions are a fundamental part of programming and included in most languages. They are known as functions, methods or procedures. Creating a function in JavaScript is similar to Java and Python! In order to create one, you must first use the `function` keyword followed by the name of the function. Then you can input your parameters within the parenthesis. 
+Functions are a fundamental part of programming and can be used in a handfull of ways to implement different programming paradigms. They can be known as functions, methods or procedures. However, in JavaScript we call them Functions! Creating a function in JavaScript is similar to Java and Python! In order to create one, you must first use the `function` keyword followed by the name of the function. Then you can input your parameters within the parenthesis. 
 
 
 ```JavaScript
@@ -53,7 +53,7 @@ return name;
 ## Objects
 <img align="right" src="https://i.pinimg.com/originals/58/d2/fa/58d2fa05030ec858fd8e30158f59fd11.gif" width="120" height="100" />
 
-Creating objects in JavaScript is vey similar to creating objects in Java.
+Objects are a critical part of Object Oriented Programming. Creating objects in JavaScript is similar to creating objects in Java.
 
 ```JavaScript
 function Car(manufacturer, model, price, km){
@@ -66,9 +66,21 @@ this.km = km
 To initialize an object in JavaScript you use the `new` keyword like you would in Java!
 `const mycar = new Car("volkswagen","jetta","NaN",198000);`
 
+❗ JavaScript offers a unique way to create objects! [Prototypes ](https://www.w3schools.com/js/js_object_prototypes.asp)can be used in a similar fashion as classes are used to make objects. The main difference between prototypes and class objects is that all prototype objects will inherit properties and methods from a prototype. Prototypes also allow you to add new methods to object constructors 
+```JavaScript
+function Car(manufacturer, model, price, km) {
+ this.manufacturer = manufacturer;
+this.model = model;
+this.price = price;
+this.km = km
+}
 
+Car.prototype.toString= function() {
+  return this.manufacturer + " " + this.model + " $" + this.price + " " this.km;
+};
+```
 ## Classes 
-Creating a class in JavaScript is simple. Just use the `class` keyword followed by the `className`. You will then be able to initialize values using a `constructor`
+Creating a class in JavaScript is simple. Just use the `class` keyword followed by the `className`. You will then be able to initialize values using a `constructor`. 
 
 ```JavaScript
 class ParkingLot{
@@ -86,8 +98,10 @@ this.capacity += 1;
 ```
 ⚠️NOTE⚠️: You do not need to write `function` when creating functions within a class.
 
+
+
 ## Anonymous Functions
-In JavaScript you are able to define a function using an expression. We can store the expression in a variable. This is known as a [anonymous functions](https://www.javascripttutorial.net/javascript-anonymous-functions/) (a function with no name!).
+In JavaScript you are able to define a function using an expression. We can store the expression in a variable. This is known as a [anonymous functions](https://www.javascripttutorial.net/javascript-anonymous-functions/) (a function with no name!). Anonymous Functions/Lambda functions are often used with functional programming since its paradigm is math based. 
 
 ```JavaScript
 
@@ -151,3 +165,35 @@ XMLHttpRequests CheckList:
 - [x] Creating new Instance
 - [ ] Ready to use ✔️ 
 
+## Unit Testing with Jest
+
+## What is Jest?
+[Jest](https://www.valentinog.com/blog/jest/) is a JavaScript Library used for creating, running and structuring tests!.
+How to setup Jest:
+First you will need to install Jest Library. To do this you will need to use the following command: `npm i jest--save-dev` Once Jest is installed you will need to configure your package file. 
+```json
+  "scripts": {
+    "test": "jest"
+  }
+```
+Once these steps are completed you will be able to use Jest!
+
+How to use Jest: 
+1. Import your module
+```JavaScript
+const math = require('./math');
+```
+2. Create test: 
+ ```JavaScript 
+test('7 + 3 = 10', () => {
+  expect(math.sum(7, 3)).toBe(10);
+});
+```
+
+3. Test 😃 
+
+
+
+
+
+ 
