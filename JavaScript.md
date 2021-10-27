@@ -119,12 +119,22 @@ Once the file is exported we can import it using the file location as parameter.
 ## Asynchronous Programming
 
 #### What is [Asynchronous Programming](https://www.bmc.com/blogs/asynchronous-programming/#:~:text=Asynchronous%20programming%20allows%20a%20user,thus%20enhancing%20the%20user%20experience.&text=Here's%20an%20example%3A%20Data%20may,to%20submit%20to%20a%20database.&text=The%20user%20can%20continue%20in,app%20while%20the%20photo%20loads.)?
-Performing multiple tasks at once, without affecting the main program flow. ✔️ 
-#### Why use Asynchronous models?
-Asynchronous models allow programs to move onto other task when others aren't completed. Asnyc models can help with user experience in a application because wait times will be cut down. Therefore a happier user.😃  
+Performing multiple tasks at once, without affecting the main program flow. 
 
-#### Async in JavaScript!
-Declare an asynchronous function with `async` keyword Within this function you can use the `await` keyword. This will allow us to wait for a promise to be fulfilled.
+#### Why use Asynchronous models?
+Asynchronous models allow programs to move onto other task when others aren't completed. Asnyc models can help with user experience in a application because wait times will be cut down. Therefore a happier user.😃 JavaScript's great implementation of Asynchronous programming is one of the reasons that many people choose to use this language when performing web development. Asynchronous implementations go hand and hand with Event Driven Paradigms. 
+
+#### Implementing Async in JavaScript!
+Declare an asynchronous function with `async` keyword. Within this function you can use the `await` keyword. This will allow us to wait for a "Promise" to be fulfilled.
+
+#### What is a Promise?
+
+> "A [Promise](https://www.w3schools.com/js/js_promise.asp) is a JavaScript object that links producing code and consuming code."
+
+
+A promise can be pending,fulfilled or rejected. Our program will act accordingly depending on the status of our promise.
+
+Lets see how we can implement `Async`, `await` and `Promise` in JavaScript! 👇 
 
 ```JavaScript
 
@@ -149,7 +159,7 @@ async function asyncExample(){
 ```
 
 ## HTTP Requests
-We can use XMLHttpRequests to access information from the web! XMLHttpRequests accesses databases using APIS and EventListenners. To first use this package we must install it since it is not installed automatically with Node.js
+We can use XMLHttpRequests to access information from the web! This library is often used for Event Driven programs! XMLHttpRequests accesses databases using APIS and EventListenners. To first use this package we must install it since it is not installed automatically with Node.js
  
 ⚠️Install XMLHttpRequests: `npm install xhr2` 
 
@@ -167,7 +177,7 @@ XMLHttpRequests CheckList:
 
 ## Unit Testing with Jest
 
-### What is Jest?
+#### What is Jest?
 [Jest](https://www.valentinog.com/blog/jest/) is a JavaScript Library used for creating, running and structuring tests!.
 How to setup Jest:
 First you will need to install Jest Library. To do this you will need to use the following command: `npm i jest--save-dev` Once Jest is installed you will need to configure your package file. 
