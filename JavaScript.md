@@ -3,12 +3,13 @@
 This journal entry is organized as seen bellow:
 * Values, Types, and Operators
 * Functions
-* Objects, Arrays, and Classes
+* Objects, Arrays, and Classes 
 * Anonymous Functions
-* Modules
-* Asynchronous Programming
-* HTTP Requests
-* Unit Testing with Jest
+* Modules 
+* Asynchronous Programming 
+* HTTP Requests  
+* Unit Testing with Jest 
+* Under the Hood  
 
 
 ## Variables, Types, and Operators
@@ -202,6 +203,10 @@ test('7 + 3 = 10', () => {
 
 3. Test 😃 
 
+
+## Under the Hood ⚙️ 
+
+Unlike Java. We do not need to compile the program before it is executed. That is because it has no compilation step! Instead, an interpreter reads over the code, interprets and runs it. This is the main difference between Java and JavaScript. Java requires compilation while JS does not. Because of this, JavaScript has become very popular because it can run in any browser "out of the box".
 
 
 
