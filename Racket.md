@@ -1,7 +1,7 @@
 # Introduction
 
 This journal entry is organized as seen bellow:
-* The basics (comments, datatypes)
+
 • Values, definitions, and expressions
 • Anonymous functions and Lambda
 • Pairs
@@ -12,7 +12,7 @@ This journal entry is organized as seen bellow:
 • Command Line Tools
 • XML Parsing
 
-## The basics
+## Values, definitions, and expressions
 Racket is very different then any other language I have with, however it does have a few similarities. For starters, you can use semicolons `;` before you add a comment. This is the same as LC3 Assembly language. Blocks comments are create with `#/` and closed with `/#`. Now that we understand how to make comments lets further our understandings of the language. a string you value
 
 You are able to create numbers value without specifying it's type eg: `100`. Racket knows that that value is an Integer without us adding a prefix like `int`. This is familiar to me as python has a similar feature. With Boolean values, you will need to use `#` followed by `t` or `f`. Characters values use `#\` as prefix followed by the character. String values simply us `"string"`.
