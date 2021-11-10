@@ -26,7 +26,9 @@ Some examples ⬇️
 (define stringVar "Hi this is a string") ; stringVar = "Hi this is a string"
 (define boolVar #t) ; boolVar = true
 ```
-Functions in racket are also very different then other languages. A function will something like this `(function val1 val2 val3 etc...)`
+
+You are also able to assign varialbes using `let` or `letrec` 
+Functions in racket are also very different then other languages. A function will look something like this `(function val1 val2 etc...)`
 
 Some examples ⬇️ 
 ```Racket 
