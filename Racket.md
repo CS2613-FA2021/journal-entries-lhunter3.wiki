@@ -2,7 +2,7 @@
 
 This journal entry is organized as seen bellow:
 
-* Values, definitions, and expressions
+* Variables, Conditionals, and functions
 * Anonymous functions and Lambda
 * Pairs
 * Lists
