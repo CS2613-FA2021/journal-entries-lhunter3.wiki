@@ -57,7 +57,7 @@ Some examples ⬇️
 ```
 ⚠️ ❗ Racket has no return statement. Instead it returns the last value executed. ❗ ⚠️
 
-. Calling a function will look something like this `(function val1 val2 etc...)`
+Calling a function will look something like this `(function val1 val2 etc...)`
 
 Some examples ⬇️ 
 ```Racket 
