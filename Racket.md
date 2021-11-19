@@ -55,7 +55,7 @@ Some examples ⬇️
  "my name is Lucas" ;  This  "response" function takes in a parameter called text and will execute "my name is Lucas". 
 )  
 ```
-⚠️ ❗  NOTE: Racket has no return statement. Instead it returns the last value executed. ❗ ⚠️
+⚠️ ❗ Racket has no return statement. Instead it returns the last value executed. ❗ ⚠️
 
 . Calling a function will look something like this `(function val1 val2 etc...)`
 
@@ -65,5 +65,28 @@ Some examples ⬇️
 (/ 5 5) ; 5/5 = 0
 (string-append "Lucas " "Hunter") ; Hunter will be appended to Lucas... -> "Lucas Hunter"
 ``` 
+## Anonymous functions and Lambda
+[Anonymous functions](https://docs.racket-lang.org/plait/lambda-tutorial.html) in racket hold the same principals as lambda in any other language. However, the syntax is a little bit different. Sometimes defining a whole function is not necessary, this is where lambda comes in to play. In Racket creating a anonymous function will look something like  `(lambda (number) (- number 9))`. Lambda becomes extremely useful when paired with other functions such as map, filter, etc.
+
+## Pairs
+A pair in racket is a data type that holds a pair of values. `(1 . 2)`. Similarly to Python's tuples, pairs are immutable. This means they cant be changed after they have been declared. Declaring a pair can look like this `(cons 1 2)`. To retrieve elements from a pair you use `car` for the first and `cdr` to retreive the second element.
+
+## Lists
+Lists are a sequence of values, similar to arrays in java and lists in python. In racket, single list can contain multiple different data types.  Unlike pairs, list are mutable. Because of this, numerous functions consume or generate lists. A list in racket will look like this. `('a' 'b' 'c')` Notice that this is a list of three characters. Unlike other languages, lists do not have a separator. To create a list in Racket you can use `'(1 2 3)` or `(list 1 2 3)`. It is important to know that lists can be nested!
+
+⚠️ ❗ `(empty?)` is a function used to determine if a list is empty! Will become useful to understand when we talk about recursion. ❗ ⚠️
+
+## Loops
+Racket uses `for` loops. For loops take an iterator and a sequence as parameters. Within the loop you have your code. A for loop can have multiple iterators but will terminate once one has reached the end of its sequence. A `for` loop does not return a value, therefore if we define a variable to loop through a list and apply a condition the variable will remain undefined. If we wish to return a result to a variable we will use the `for/list` function. To break a loop you can use `#:break (condition)` This will terminate the loop once a condition has been reached.
 
 
+[Some examples](https://beautifulracket.com/explainer/loops.html) 🔽 
+```Racket
+(for ([i (list 1 2 3)]) ; iterator binding
+  (println i)) 
+
+(for ([i (list 1 2 3)]
+      [j (list 1 2)])
+  (println (list i j)))
+
+```
