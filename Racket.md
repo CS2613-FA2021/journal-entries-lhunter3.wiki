@@ -2,15 +2,15 @@
 
 This journal entry is organized as seen bellow:
 
-• Values, definitions, and expressions
-• Anonymous functions and Lambda
-• Pairs
-• Lists
-• Looping
-• Recursion
-• Packages
-• Command Line Tools
-• XML Parsing
+* Values, definitions, and expressions
+* Anonymous functions and Lambda
+* Pairs
+* Lists
+* Looping
+* Recursion
+* Packages
+* Command Line Tools
+* XML Parsing
 
 ## Values, definitions, and expressions
 Racket is very different then any other language I have worked with, however it does have a few similarities. For starters, you can use semicolons `;` to insert a comment  in your file. This is the same as LC3 Assembly language. Blocks comments are create with `#/` and closed with `/#`. Now that I understand how to make comments I can further my understandings of the language. 
