@@ -2,7 +2,7 @@
 
 This journal entry is organized as seen bellow:
 
-* Variables, Conditionals, and functions
+* Comments, Variables, Conditionals, and Functions
 * Anonymous functions and Lambda
 * Pairs
 * Lists
@@ -12,10 +12,11 @@ This journal entry is organized as seen bellow:
 * Command Line Tools
 * XML Parsing
 
-## Values, definitions, and expressions
+## Comments, Variables, Conditionals, and Functions
+### Comments
 Racket is very different then any other language I have worked with, however it does have a few similarities. For starters, you can use semicolons `;` to insert a comment  in your file. This is the same as LC3 Assembly language. Blocks comments are create with `#/` and closed with `/#`. Now that I understand how to make comments I can further my understandings of the language. 
 
-### Values
+### Variables
 You are able to create numbers value without specifying it's type eg: `100`. Racket knows that that value is an Integer without us adding a prefix like `int`. This is familiar to me as python has a similar feature. With Boolean values, you will need to use `#` followed by `t` or `f`. Characters values use `#\` as prefix followed by the character. String values simply use quotations `"string"`.
 
 Now that we understand Rackets datatypes, we might wonder, how do we assign variables?
@@ -34,7 +35,7 @@ You are also able to assign variables using `let` or `letrec`
 
 Like other languages Racket uses conditionals. These are conditions that must/must not be met in order to execute a section of code. Conditions in Racket  remind me a lot of Assembly code. If statements look like `(if booleanValue (code executed when true) (code executed when false))`. If we have multiple conditions it is much better to use this method.
 
-⬇️ 
+Some examples ⬇️ 
 ```Racket
 (cond
  [condition1)
@@ -51,12 +52,12 @@ Functions are a fundamental part of programming, especially in Racket! This lang
 Some examples ⬇️ 
 ```Racket
 (define (response text)
- "AWNSER"
+ "my name is Lucas" ;  This  "response" function takes in a parameter called text and will execute "my name is Lucas". 
 )  
 ```
 ⚠️ ❗  NOTE: Racket has no return statement. Instead it returns the last value executed. ❗ ⚠️
 
-This  response function takes in a parameter called text and will display AWNSER when called. Calling a function will look something like this `(function val1 val2 etc...)`
+. Calling a function will look something like this `(function val1 val2 etc...)`
 
 Some examples ⬇️ 
 ```Racket 
