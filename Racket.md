@@ -131,3 +131,15 @@ Converting XML File to X-expr ⬇️
 ```
 Once the file has been loaded into an object, you will be able to search for data within paths. To do this you will make use to the xml/path package. Lets say we want to gather some data held within a class of the XML file. We can use `(se-path*/list path xexprObj)` function to return a list of values found at the specified path. Now we have a list of useable data!
 
+## Under the Hood
+In Racket every code expression is compiled to a internal bytecode format. This compilation happens automatically. Once our code is translated into bytecode, the bytecode compiler applies standard optimizations. Once optimized the code will be further compiled with the just-in-time compiler. This process happens on the fly. Therefore, we do not need to compile our program at every excecution like in Java.
+
+## My Opinion
+
+I will go over the Pros and Cons of programming with Racket followed by my conclusion.
+
+For starters, I really enjoyed how small the functions where. I also enjoyed the debug feature on DrRacket. I found myself using this tool often to debug my recursive functions. This tool allowed me to view the stack and to really see what was happening with my code during execution.
+
+On the other hand, I did not enjoy the implementation of arithmetic `(+ 1 2)` I found this annoying. Moreover, I did not enjoy conditional statements. These where a headache for no reason. What happened to using `&&` `||` `!`? Instead racket developers decided to flex their knowledge of truth tables. I also did not enjoy the fact that functions do not have `return`.
+
+In conclusion, I am happy to have learned racket. It has shown me how much better I enjoy Python. It has also taught me how to read the documentation for hours at a time since there's very limited available resources. I have learned that I will not be taking a job if Racket is required.
