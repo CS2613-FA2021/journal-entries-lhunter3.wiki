@@ -9,8 +9,9 @@ This journal entry is organized as seen bellow:
 * Looping
 * Recursion
 * Packages
-* Command Line Tools
 * XML Parsing
+* Under the Hood
+* Personal Opinion
 
 ## Comments, Variables, Conditionals, and Functions
 ### Comments
@@ -80,7 +81,7 @@ Lists are a sequence of values, similar to arrays in java and lists in python. I
 Racket uses `for` loops. For loops take an iterator and a sequence as parameters. Within the loop you have your code. A for loop can have multiple iterators but will terminate once one has reached the end of its sequence. A `for` loop does not return a value, therefore if we define a variable to loop through a list and apply a condition the variable will remain undefined. If we wish to return a result to a variable we will use the `for/list` function. To break a loop you can use `#:break (condition)` This will terminate the loop once a condition has been reached.
 
 
-[Some examples](https://beautifulracket.com/explainer/loops.html) 🔽 
+[Some examples](https://beautifulracket.com/explainer/loops.html) ⬇️ 
 ```Racket
 (for ([i (list 1 2 3)]) ; iterator binding
   (println i)) 
@@ -90,3 +91,43 @@ Racket uses `for` loops. For loops take an iterator and a sequence as parameters
   (println (list i j)))
 
 ```
+
+## Recursion
+Recursion is when a function calls itself. This is useful when functional programming since we are not aloud to use loops. There are two main steps to apply when using recursion. The first step is defining the base case (eg. end of list, n = 1). Our function terminate once the condition has been reached. The second step is applying a recursive call. (calling the function)
+
+[Some examples](https://beautifulracket.com/explainer/recursion.html) ⬇️
+```Racket
+define (factorial n)
+  (if (= n 1)                               ;BASE CASE
+      1
+      (* n (factorial (- n 1)))))           ;RECURSIVE CALL
+
+(factorial 20) ; 2432902008176640000
+```
+
+## Packages
+A package is a set of libraries. Installing a package to your local machine will look like : `raco pkg install ‹pkg-name›` When a package is installed you must import it in your file using `require`. This reminds me a lot of pythons implementation of importing.
+
+## XML Parsing
+When working with xml files you will need to import these packages.
+
+```Racket
+(require xml)
+(require xml/path)
+(require rackunit)
+(require racket/string)
+(require explorer)
+```
+
+First you must install and import the required packages. After, you can start by converting your XML file to an object. This X-expr object will be used to gather and modify data. 
+
+Converting XML File to X-expr ⬇️ 
+```Racket 
+(define (load-xexpr path)
+ (define cleaner (eliminate-whitespace '(property) not))
+ (xml->xexpr (cleaner (document-element (read-xml/document (open-input-file path))))))
+
+(define xexprObj (load-xepr "xmlfilename.xml"))
+```
+Once the file has been loaded into an object, you will be able to search for data within paths. To do this you will make use to the xml/path package. Lets say we want to gather some data held within a class of the XML file. We can use `(se-path*/list path xexprObj)` function to return a list of values found at the specified path. Now we have a list of useable data!
+
