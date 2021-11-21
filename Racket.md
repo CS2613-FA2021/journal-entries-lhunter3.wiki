@@ -14,10 +14,10 @@ This journal entry is organized as seen bellow:
 * Personal Opinion
 
 ## Comments, Variables, Conditionals, and Functions
-### Comments
+### Comments 💬 
 Racket is very different then any other language I have worked with, however it does have a few similarities. For starters, you can use semicolons `;` to insert a comment  in your file. This is the same as LC3 Assembly language. Blocks comments are create with `#/` and closed with `/#`. Now that I understand how to make comments I can further my understandings of the language. 
 
-### Variables
+### Variables 
 You are able to create numbers value without specifying it's type eg: `100`. Racket knows that that value is an Integer without us adding a prefix like `int`. This is familiar to me as python has a similar feature. With Boolean values, you will need to use `#` followed by `t` or `f`. Characters values use `#\` as prefix followed by the character. String values simply use quotations `"string"`.
 
 Now that we understand Rackets datatypes, we might wonder, how do we assign variables?
@@ -32,7 +32,7 @@ Some examples ⬇️
 
 You are also able to assign variables using `let` or `letrec` 
 
-### Conditionals
+### Conditionals 
 
 Like other languages Racket uses conditionals. These are conditions that must/must not be met in order to execute a section of code. Conditions in Racket  remind me a lot of Assembly code. If statements look like `(if booleanValue (code executed when true) (code executed when false))`. If we have multiple conditions it is much better to use this method.
 
@@ -69,7 +69,7 @@ Some examples ⬇️
 ## Anonymous functions and Lambda
 [Anonymous functions](https://docs.racket-lang.org/plait/lambda-tutorial.html) in racket hold the same principals as lambda in any other language. However, the syntax is a little bit different. Sometimes defining a whole function is not necessary, this is where lambda comes in to play. In Racket creating a anonymous function will look something like  `(lambda (number) (- number 9))`. Lambda becomes extremely useful when paired with other functions such as map, filter, etc.
 
-## Pairs
+## Pairs 
 A pair in racket is a data type that holds a pair of values. `(1 . 2)`. Similarly to Python's tuples, pairs are immutable. This means they cant be changed after they have been declared. Declaring a pair can look like this `(cons 1 2)`. To retrieve elements from a pair you use `car` for the first and `cdr` to retreive the second element.
 
 ## Lists
@@ -77,7 +77,7 @@ Lists are a sequence of values, similar to arrays in java and lists in python. I
 
 ⚠️ ❗ `(empty?)` is a function used to determine if a list is empty! Will become useful to understand when we talk about recursion. ❗ ⚠️
 
-## Loops
+## Loops 🔁
 Racket uses `for` loops. For loops take an iterator and a sequence as parameters. Within the loop you have your code. A for loop can have multiple iterators but will terminate once one has reached the end of its sequence. A `for` loop does not return a value, therefore if we define a variable to loop through a list and apply a condition the variable will remain undefined. If we wish to return a result to a variable we will use the `for/list` function. To break a loop you can use `#:break (condition)` This will terminate the loop once a condition has been reached.
 
 
@@ -92,7 +92,7 @@ Racket uses `for` loops. For loops take an iterator and a sequence as parameters
 
 ```
 
-## Recursion
+## Recursion 
 Recursion is when a function calls itself. This is useful when functional programming since we are not aloud to use loops. There are two main steps to apply when using recursion. The first step is defining the base case (eg. end of list, n = 1). Our function terminate once the condition has been reached. The second step is applying a recursive call. (calling the function)
 
 [Some examples](https://beautifulracket.com/explainer/recursion.html) ⬇️
@@ -105,7 +105,7 @@ define (factorial n)
 (factorial 20) ; 2432902008176640000
 ```
 
-## Packages
+## Packages 📦 
 A package is a set of libraries. Installing a package to your local machine will look like : `raco pkg install ‹pkg-name›` When a package is installed you must import it in your file using `require`. This reminds me a lot of pythons implementation of importing.
 
 ## XML Parsing
@@ -131,10 +131,10 @@ Converting XML File to X-expr ⬇️
 ```
 Once the file has been loaded into an object, you will be able to search for data within paths. To do this you will make use to the xml/path package. Lets say we want to gather some data held within a class of the XML file. We can use `(se-path*/list path xexprObj)` function to return a list of values found at the specified path. Now we have a list of useable data!
 
-## Under the Hood
+## Under the Hood ⚙️ 
 In Racket every code expression is compiled to a internal bytecode format. This compilation happens automatically. Once our code is translated into bytecode, the bytecode compiler applies standard optimizations. Once optimized the code will be further compiled with the just-in-time compiler. This process happens on the fly. Therefore, we do not need to compile our program at every excecution like in Java.
 
-## My Opinion
+## My Opinion 💭 
 
 I will go over the Pros and Cons of programming with Racket followed by my conclusion.
 
