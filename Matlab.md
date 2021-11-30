@@ -1,3 +1,5 @@
+## Introduction
+
 This journal entry is organized as seen bellow:
 
 * Comments, Variables, Conditionals, and Functions
