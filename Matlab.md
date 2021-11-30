@@ -14,5 +14,5 @@ This journal entry is organized as seen bellow:
 * Toolboxes
 * Pre-allocation
 * Basic Machine Learning
-
-## Comments, Variables, Conditionals, and Functions
+* Behind the Hood
+* My Opinion
