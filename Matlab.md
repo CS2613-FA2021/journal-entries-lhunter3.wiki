@@ -98,7 +98,52 @@ end
 % 4
 % 7
 % 10
-
+```
 ## Matrix Operations
 
-In MATLAB you are able to add, multiply, divide, and substract matrices. You are also able to transpose ma
+In MATLAB you are able to add, multiply, divide, substract, and transpose matrices. You are also able to find eigenvalues and singular values. 
+
+Examples ⬇️ 
+
+```MATLAB
+
+A = [1 2 3; 4 5 6;  7 8 9] 
+B = A`                     % B is transpose matrix A
+C = A + B                  % ADD
+D = B - A                  % SUBTRACT
+E = C * D                  % MULTIPLY
+F = D / E                  % DIVIDE
+eig(A)                     % eigenvalues 
+```
+
+## Functions and Function Handles
+
+### Functions 
+Creating a function in MATLAB is also different than other languages I have worked with. To create a function you must first define that it is a `function` after you need to specify the name(s) of variables that are to be returned. Now you can define the function name followed by its parameters. Similar to for loops, you will need the keyword `end` at the end of a function.
+
+A creating a function in MATLAB will look something like ⬇️  
+
+```MATLAB
+function sum = calcSum(a,b)
+   sum = a + b;
+end
+```
+Calling a function in MATLAB will look something like ⬇️  
+```MATLAB
+result = sum(2,2);
+```
+### Functions Handles
+
+A function handle is a MATLAB data type that stores an association to a function. This allows you to call the function no mater its location. Function handles are often used when passing a function to another function, specifying callback functions and when calling local functions outside the main function.
+
+Functions and function handles are both created in the same way. However they are called differently. When we call a function handle we can assign the function to a variable using `@` now we can use this variable as a function.
+
+Calling a function handle in MATLAB will look something like ⬇️  
+
+```MATLAB
+var = @sum;
+a = 5;
+b = 5;
+sum = variable(a,b)
+% sum = 10
+```
