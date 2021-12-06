@@ -70,13 +70,14 @@ The expected result for number + string is 12. However it is very possible that 
 
 ## Shaping and indexing Arrays
 
-Lets create a 3x3 Array!
+Lets create a 3x3 Array! You are able to change a matrices shape using the `reshape` function. This function takes a matrix, dim1, dim2 as parameters.
 
 ```MATLAB
 A = [1 2 3; 
      4 5 6; 
      7 8 9]
 
+B = reshape(A,1,9)
 ```
 Indexing arrays is simular to indexing cell arrays. We must specify the row and column. If we want the element of the second row and third third column `A(3,2)` If we want all the elements from row 1 to 2 we can use `A(1:2,:)` this reminds me of python slicing.
 
