@@ -8,7 +8,7 @@ This journal entry is organized as seen bellow:
 * Data type conversion
 * Repercussions of no strict typing
 * Shaping and indexing Arrays
-* Implicit vs explicit looping
+* Looping
 * Matrix Operations
 * Functions and Function Handles
 * Toolboxes
@@ -35,7 +35,7 @@ These data types are data containers. A structure array is a type of array that 
 
 
 Examples ⬇️
-```MatLab
+```MATLAB
 
 %% Structure
 person(1).id = 3293830;
@@ -51,17 +51,17 @@ personCell(1,:) = {'3293830',"Lucas",'M'};
 
 ## Data Types
 
-There are multiple data types in MatLab. Like other languages, Matlab supports numeric, character and string types. MatLab also offers other data types such as Dates and Time , categorical arrays, tables, timetables, structures and cell array data types. 
+There are multiple data types in MATLAB. Like other languages, MATLAB supports numeric, character and string types. MATLAB also offers other data types such as Dates and Time , categorical arrays, tables, timetables, structures and cell array data types. 
 
 ## Data type conversion
 
-MatLab has [functions](https://www.mathworks.com/help/matlab/data-type-conversion.html) that we can use to convert data types. Numeric <-> string conversions, Hex <-> Binary conversions, DateTime <-> Numbers and text conversions and text in Table <-> Categorical array conversions are all possible with the help of these functions.
+MATLAB has [functions](https://www.mathworks.com/help/matlab/data-type-conversion.html) that we can use to convert data types. Numeric <-> string conversions, Hex <-> Binary conversions, DateTime <-> Numbers and text conversions and text in Table <-> Categorical array conversions are all possible with the help of these functions.
 
 ## Repercussions of no strict typing
 
-A strictly typed language is a language that enforces typing on all data. For example Java is a strictly typed language since we need to specify the variables data type! We do not need to do this in MatLab. Insead types are inferred, this offers a lot more flexibility. However, with flexibility also comes issues.
+A strictly typed language is a language that enforces typing on all data. For example Java is a strictly typed language since we need to specify the variables data type! We do not need to do this in MATLAB. Insead types are inferred, this offers a lot more flexibility. However, with flexibility also comes issues.
 
-```MatLab
+```MATLAB
 number = 6;
 string "6";
 ```
@@ -72,11 +72,33 @@ The expected result for number + string is 12. However it is very possible that 
 
 Lets create a 3x3 Array!
 
-```Matlab
+```MATLAB
 A = [1 2 3; 
      4 5 6; 
      7 8 9]
 
 ```
-Indexing arrays is simular to indexing cell arrays. We must specify the row and column. If we want the element of the second row and third third column `A(3,2)` If we want all the elements from row 1 to 2 we can use `A(:2,:) this reminds me of python slicing.
+Indexing arrays is simular to indexing cell arrays. We must specify the row and column. If we want the element of the second row and third third column `A(3,2)` If we want all the elements from row 1 to 2 we can use `A(1:2,:)` this reminds me of python slicing.
 
+## Looping
+
+Creating a for loop in MATLAB is a little different than other languages. Instead of brackets you use the keyword `end`
+
+Examples ⬇️
+
+```MATLAB
+
+for a = [2 3 4 7 10]
+disp(a);
+end
+
+% Output: 
+% 2 
+% 3
+% 4
+% 7
+% 10
+
+## Matrix Operations
+
+In MATLAB you are able to add, multiply, divide, and substract matrices. You are also able to transpose ma
