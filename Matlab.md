@@ -189,5 +189,10 @@ When a MATLAB program is executed, the JIT Compiler optimizes the code and trans
 
 
 ## My Opinion 
+I will go over the Pros and Cons of programming with MATLAB followed by my conclusion.
 
+For starters, I really enjoyed how easy it was to import csv files into data structures. This reminded me a lot of the 'pandas' library that python offers. I also enjoyed how similar plotting was compared to the `matplotlib` library. These familiarities are part of the reason why I enjoyed MATLAB.
 
+On the other hand, I did not enjoy the long loading times that came with this language.
+
+In conclusion, I am happy to have learned MATLAB. However, I will most likely not be using it in the future since I am not a big fan of statistics and plotting graphs! Moreover, there are better alternatives. 
