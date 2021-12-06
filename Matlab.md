@@ -66,4 +66,17 @@ number = 6;
 string "6";
 ```
 
-The expected result for number + string is 12. However it is very possible that the data types are not converted properly and we are left with the string 66 instead of an integer 12.
+The expected result for number + string is 12. However it is very possible that the data types are not converted properly and we are left with the string 66 instead of an integer with the value of 12.
+
+## Shaping and indexing Arrays
+
+Lets create a 3x3 Array!
+
+```Matlab
+A = [1 2 3; 
+     4 5 6; 
+     7 8 9]
+
+```
+Indexing arrays is simular to indexing cell arrays. We must specify the row and column. If we want the element of the second row and third third column `A(3,2)` If we want all the elements from row 1 to 2 we can use `A(:2,:) this reminds me of python slicing.
+
