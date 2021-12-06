@@ -147,3 +147,33 @@ b = 5;
 sum = variable(a,b)
 % sum = 10
 ```
+
+## Toolboxes
+
+Toolboxes are similar to libraries. These toolboxes can include code, data, apps, examples, and documentation. Much like other languages, you are able to create you're own toolboxes and share them with others. Moreover you can use other peoples toolboxes. To do so you must install the packages within the MATLAB application.
+
+## Pre-allocation 
+
+Pre-allocation is the act of allocating memory before we need it. It is good practice to pre allocate memory and set it to 0. Once the memory has been pre allocated we continue normally. Pre allocating memory will result in faster running times.
+
+[Example](https://www.mathworks.com/help/matlab/matlab_prog/preallocating-arrays.html) ⬇️ 
+
+```MATLAB
+tic
+x = 0;
+for k = 2:1000000
+   x(k) = x(k-1) + 5;
+end
+toc
+
+   % Elapsed time is 0.301528 seconds.
+
+tic
+x = zeros(1,1000000);
+for k = 2:1000000
+   x(k) = x(k-1) + 5;
+end
+toc
+
+   % Elapsed time is 0.011938 seconds.
+```
