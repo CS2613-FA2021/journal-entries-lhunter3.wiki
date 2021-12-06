@@ -31,13 +31,39 @@ pie(x,y)
 ```
 ## Structures and Cell Arrays
 
-A structure array is a type of array that contains data fields. These data fields are accessed by name.
+These data types are data containers. A structure array is a type of array that contains data fields. These data fields are accessed by name. On the other hand, fields within a cell array are accessed with the help of numeric indexing.
+
 
 Examples ⬇️
 ```MatLab
+
+%% Structure
 person(1).id = 3293830;
 persone(1).name = "Lucas";
 person(1).sex = 'M';
+% person(1).name will return "Lucas"
+
+%% Cell
+personCell(1,:) = {'3293830',"Lucas",'M'};
+% percsonCell(1,2) will return "Lucas"
 
 ```
 
+## Data Types
+
+There are multiple data types in MatLab. Like other languages, Matlab supports numeric, character and string types. MatLab also offers other data types such as Dates and Time , categorical arrays, tables, timetables, structures and cell array data types. 
+
+## Data type conversion
+
+MatLab has [functions](https://www.mathworks.com/help/matlab/data-type-conversion.html) that we can use to convert data types. Numeric <-> string conversions, Hex <-> Binary conversions, DateTime <-> Numbers and text conversions and text in Table <-> Categorical array conversions are all possible with the help of these functions.
+
+## Repercussions of no strict typing
+
+A strictly typed language is a language that enforces typing on all data. For example Java is a strictly typed language since we need to specify the variables data type! We do not need to do this in MatLab. Insead types are inferred, this offers a lot more flexibility. However, with flexibility also comes issues.
+
+```MatLab
+number = 6;
+string "6";
+```
+
+The expected result for number + string is 12. However it is very possible that the data types are not converted properly and we are left with the string 66 instead of an integer 12.
