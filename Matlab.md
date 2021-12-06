@@ -31,4 +31,13 @@ pie(x,y)
 ```
 ## Structures and Cell Arrays
 
+A structure array is a type of array that contains data fields. These data fields are accessed by name.
+
+Examples ⬇️
+```MatLab
+person(1).id = 3293830;
+persone(1).name = "Lucas";
+person(1).sex = 'M';
+
+```
 
