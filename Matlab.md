@@ -31,7 +31,7 @@ pie(x,y)
 ```
 ## Structures and Cell Arrays
 
-These data types are data containers. A structure array is a type of array that contains data fields. These data fields are accessed by name. On the other hand, fields within a cell array are accessed with the help of numeric indexing.
+These data types are data containers. A structure array is a type of array that contains data fields, these data fields are accessed by name. Structures can play an important role in object oriented programming within MATALB. On the other hand, fields within a cell array are accessed with the help of numeric indexing.
 
 
 Examples ⬇️
@@ -59,7 +59,7 @@ MATLAB has [functions](https://www.mathworks.com/help/matlab/data-type-conversio
 
 ## Repercussions of no strict typing
 
-A strictly typed language is a language that enforces typing on all data. For example Java is a strictly typed language since we need to specify the variables data type! We do not need to do this in MATLAB. Insead types are inferred, this offers a lot more flexibility. However, with flexibility also comes issues.
+A strictly typed language is a language that enforces typing on all data. For example Java is a strictly typed language since we need to specify the variables data type! We do not need to do this in MATLAB. Instead types are inferred, this offers a lot more flexibility. However, with flexibility also comes issues.
 
 ```MATLAB
 number = 6;
@@ -178,3 +178,16 @@ toc
 
    % Elapsed time is 0.011938 seconds.
 ```
+
+## Basic Machine Learning 🤖 
+
+Machine learning is the study of computer algorithms that can improve automatically through experience and by the use of data. [(Wikipedia)](https://en.wikipedia.org/wiki/Machine_learning)The goal of basic machine learning is to build a model that makes predictions based on training data sets. Machine learning algorithms are often used when tasks are unfeasible to develop with a conventional algorithm. A good example of this would be a email filtering algorithm.
+
+
+## Behind the Hood ⚙️ 
+When a MATLAB program is executed, the JIT Compiler optimizes the code and translates it into machine level code. Because of this, we do not need to compile and link files like we would in java or c. Moreover, because MATLAB uses JIT Compiler we are able to re-use the compiled machine code. This means we can run a program multiple times without re compiling it at every execution.
+
+
+## My Opinion 
+
+
